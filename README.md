@@ -72,7 +72,7 @@ Conduit is a blockchain infrastructure provider that lets teams design, deploy, 
 
 Everything profiled for Conduit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conduit/](https://apis.io/providers/conduit/)** — or go straight to one of the APIs or properties below.
 
-### APIs (52)
+### APIs (60)
 
 - [Conduit Aevo Mainnet Prod 0 API](https://apis.io/apis/conduit/conduit-aevo-mainnet-prod-0-api/) — The Aevo Mainnet Prod 0 API from Conduit — 1 operation(s) for aevo mainnet prod 0.
 - [Conduit Aevo Testnet K1zx5a2ajj API](https://apis.io/apis/conduit/conduit-aevo-testnet-k1zx5a2ajj-api/) — The Aevo Testnet K1zx5a2ajj API from Conduit — 1 operation(s) for aevo testnet k1zx5a2ajj.
@@ -83,7 +83,6 @@ Everything profiled for Conduit is published on APIs.io rather than in this repo
 - [Conduit Codex Mainnet 4s9qf7vr0k API](https://apis.io/apis/conduit/conduit-codex-mainnet-4s9qf7vr0k-api/) — The Codex Mainnet 4s9qf7vr0k API from Conduit — 1 operation(s) for codex mainnet 4s9qf7vr0k.
 - [Conduit Codex Testnet Vmc5bxalmp API](https://apis.io/apis/conduit/conduit-codex-testnet-vmc5bxalmp-api/) — The Codex Testnet Vmc5bxalmp API from Conduit — 1 operation(s) for codex testnet vmc5bxalmp.
 - [Conduit Demo Cdk G3 API](https://apis.io/apis/conduit/conduit-conduit-demo-cdk-g3-api/) — The Conduit Demo Cdk G3 API from Conduit — 1 operation(s) for conduit demo cdk g3.
-- [Conduit Cypher Testnet Uvgtmiptr7 API](https://apis.io/apis/conduit/conduit-cypher-testnet-uvgtmiptr7-api/) — The Cypher Testnet Uvgtmiptr7 API from Conduit — 1 operation(s) for cypher testnet uvgtmiptr7.
 - [Conduit Dia Lasernet Mainnet N208gs8dc3 API](https://apis.io/apis/conduit/conduit-dia-lasernet-mainnet-n208gs8dc3-api/) — The Dia Lasernet Mainnet N208gs8dc3 API from Conduit — 1 operation(s) for dia lasernet mainnet n208gs8dc3.
 - [Conduit Doma Dev Ix58nm4rnd API](https://apis.io/apis/conduit/conduit-doma-dev-ix58nm4rnd-api/) — The Doma Dev Ix58nm4rnd API from Conduit — 1 operation(s) for doma dev ix58nm4rnd.
 - [Conduit Doma Mainnet Qvzsfv8nv0 API](https://apis.io/apis/conduit/conduit-doma-mainnet-qvzsfv8nv0-api/) — The Doma Mainnet Qvzsfv8nv0 API from Conduit — 1 operation(s) for doma mainnet qvzsfv8nv0.
@@ -96,28 +95,21 @@ Everything profiled for Conduit is published on APIs.io rather than in this repo
 - [Conduit Hpp Sepolia Turdrv0107 API](https://apis.io/apis/conduit/conduit-hpp-sepolia-turdrv0107-api/) — The Hpp Sepolia Turdrv0107 API from Conduit — 1 operation(s) for hpp sepolia turdrv0107.
 - [Conduit Katana API](https://apis.io/apis/conduit/conduit-katana-api/) — The Katana API from Conduit — 1 operation(s) for katana.
 - [Conduit Katana Bokuto API](https://apis.io/apis/conduit/conduit-katana-bokuto-api/) — The Katana Bokuto API from Conduit — 1 operation(s) for katana bokuto.
-- [Conduit Kewi Green Svxeewxcc5 API](https://apis.io/apis/conduit/conduit-kewi-green-svxeewxcc5-api/) — The Kewi Green Svxeewxcc5 API from Conduit — 1 operation(s) for kewi green svxeewxcc5.
 - [Conduit Lyra Mainnet 0 API](https://apis.io/apis/conduit/conduit-lyra-mainnet-0-api/) — The Lyra Mainnet 0 API from Conduit — 1 operation(s) for lyra mainnet 0.
 - [Conduit Metal L2 Testnet 3bbzi9kufn API](https://apis.io/apis/conduit/conduit-metal-l2-testnet-3bbzi9kufn-api/) — The Metal L2 Testnet 3bbzi9kufn API from Conduit — 1 operation(s) for metal l2 testnet 3bbzi9kufn.
 - [Conduit Metal Mainnet 0 API](https://apis.io/apis/conduit/conduit-metal-mainnet-0-api/) — The Metal Mainnet 0 API from Conduit — 1 operation(s) for metal mainnet 0.
 - [Conduit Mode Mainnet 0 API](https://apis.io/apis/conduit/conduit-mode-mainnet-0-api/) — The Mode Mainnet 0 API from Conduit — 1 operation(s) for mode mainnet 0.
 - [Conduit Mode Sepolia Vtnhnpim72 API](https://apis.io/apis/conduit/conduit-mode-sepolia-vtnhnpim72-api/) — The Mode Sepolia Vtnhnpim72 API from Conduit — 1 operation(s) for mode sepolia vtnhnpim72.
-- [Conduit Onyx 6l1k4gho61 API](https://apis.io/apis/conduit/conduit-onyx-6l1k4gho61-api/) — The Onyx 6l1k4gho61 API from Conduit — 1 operation(s) for onyx 6l1k4gho61.
 - [Conduit Orderly L2 4460 Sepolia 8tc3sd7dvy API](https://apis.io/apis/conduit/conduit-orderly-l2-4460-sepolia-8tc3sd7dvy-api/) — The Orderly L2 4460 Sepolia 8tc3sd7dvy API from Conduit — 1 operation(s) for orderly l2 4460 sepolia 8tc3sd7dvy.
 - [Conduit Orderly Mainnet 0 API](https://apis.io/apis/conduit/conduit-orderly-mainnet-0-api/) — The Orderly Mainnet 0 API from Conduit — 1 operation(s) for orderly mainnet 0.
 - [Conduit Pepu V2 Mainnet 0 API](https://apis.io/apis/conduit/conduit-pepu-v2-mainnet-0-api/) — The Pepu V2 Mainnet 0 API from Conduit — 1 operation(s) for pepu v2 mainnet 0.
 - [Conduit Phala Mainnet 0 API](https://apis.io/apis/conduit/conduit-phala-mainnet-0-api/) — The Phala Mainnet 0 API from Conduit — 1 operation(s) for phala mainnet 0.
 - [Conduit Plume Mainnet 1 API](https://apis.io/apis/conduit/conduit-plume-mainnet-1-api/) — The Plume Mainnet 1 API from Conduit — 1 operation(s) for plume mainnet 1.
 - [Conduit Plume Testnet 1 API](https://apis.io/apis/conduit/conduit-plume-testnet-1-api/) — The Plume Testnet 1 API from Conduit — 1 operation(s) for plume testnet 1.
-- [Conduit Powerloom Mainnet V2 V52tbqo4if API](https://apis.io/apis/conduit/conduit-powerloom-mainnet-v2-v52tbqo4if-api/) — The Powerloom Mainnet V2 V52tbqo4if API from Conduit — 1 operation(s) for powerloom mainnet v2 v52tbqo4if.
 - [Conduit Prod Testnet 0eakp60405 API](https://apis.io/apis/conduit/conduit-prod-testnet-0eakp60405-api/) — The Prod Testnet 0eakp60405 API from Conduit — 1 operation(s) for prod testnet 0eakp60405.
 - [Conduit Ronin Mainnet Bfz9fadqzl API](https://apis.io/apis/conduit/conduit-ronin-mainnet-bfz9fadqzl-api/) — The Ronin Mainnet Bfz9fadqzl API from Conduit — 1 operation(s) for ronin mainnet bfz9fadqzl.
 - [Conduit Saigon Testnet Cc58e966ql API](https://apis.io/apis/conduit/conduit-saigon-testnet-cc58e966ql-api/) — The Saigon Testnet Cc58e966ql API from Conduit — 1 operation(s) for saigon testnet cc58e966ql.
 - [Conduit Sepolia Superseed 826s35710w API](https://apis.io/apis/conduit/conduit-sepolia-superseed-826s35710w-api/) — The Sepolia Superseed 826s35710w API from Conduit — 1 operation(s) for sepolia superseed 826s35710w.
-- [Conduit Sheer Tan Crawdad Ggq0xy4dvx API](https://apis.io/apis/conduit/conduit-sheer-tan-crawdad-ggq0xy4dvx-api/) — The Sheer Tan Crawdad Ggq0xy4dvx API from Conduit — 1 operation(s) for sheer tan crawdad ggq0xy4dvx.
-- [Conduit Stratostack 8h1p47v0ck API](https://apis.io/apis/conduit/conduit-stratostack-8h1p47v0ck-api/) — The Stratostack 8h1p47v0ck API from Conduit — 1 operation(s) for stratostack 8h1p47v0ck.
-- [Conduit Stratostack Dpd6y4jwnm API](https://apis.io/apis/conduit/conduit-stratostack-dpd6y4jwnm-api/) — The Stratostack Dpd6y4jwnm API from Conduit — 1 operation(s) for stratostack dpd6y4jwnm.
-- [Conduit Superposition 1v9rjalnat API](https://apis.io/apis/conduit/conduit-superposition-1v9rjalnat-api/) — The Superposition 1v9rjalnat API from Conduit — 1 operation(s) for superposition 1v9rjalnat.
 - [Conduit Superseed Mainnet 0 API](https://apis.io/apis/conduit/conduit-superseed-mainnet-0-api/) — The Superseed Mainnet 0 API from Conduit — 1 operation(s) for superseed mainnet 0.
 - [Conduit Tempo API](https://apis.io/apis/conduit/conduit-tempo-api/) — The Tempo API from Conduit — 1 operation(s) for tempo.
 - [Conduit Tempo Moderato API](https://apis.io/apis/conduit/conduit-tempo-moderato-api/) — The Tempo Moderato API from Conduit — 1 operation(s) for tempo moderato.
@@ -126,6 +118,22 @@ Everything profiled for Conduit is published on APIs.io rather than in this repo
 - [Conduit Zama Testnet 0 API](https://apis.io/apis/conduit/conduit-zama-testnet-0-api/) — The Zama Testnet 0 API from Conduit — 1 operation(s) for zama testnet 0.
 - [Conduit Zora Mainnet 0 API](https://apis.io/apis/conduit/conduit-zora-mainnet-0-api/) — The Zora Mainnet 0 API from Conduit — 1 operation(s) for zora mainnet 0.
 - [Conduit Zora Sepolia 0thyhxtf5e API](https://apis.io/apis/conduit/conduit-zora-sepolia-0thyhxtf5e-api/) — The Zora Sepolia 0thyhxtf5e API from Conduit — 1 operation(s) for zora sepolia 0thyhxtf5e.
+- [Conduit Edu Chain Mainnet API](https://apis.io/apis/conduit/conduit-edu-chain-mainnet-api/) — The Edu Chain Mainnet API from Conduit — 1 operation(s) for edu chain mainnet.
+- [Conduit Edu Chain Testnet API](https://apis.io/apis/conduit/conduit-edu-chain-testnet-api/) — The Edu Chain Testnet API from Conduit — 1 operation(s) for edu chain testnet.
+- [Conduit Elysium Testnet API](https://apis.io/apis/conduit/conduit-elysium-testnet-api/) — The Elysium Testnet API from Conduit — 1 operation(s) for elysium testnet.
+- [Conduit Reya Cronos API](https://apis.io/apis/conduit/conduit-reya-cronos-api/) — The Reya Cronos API from Conduit — 1 operation(s) for reya cronos.
+- [Conduit Reya Network API](https://apis.io/apis/conduit/conduit-reya-network-api/) — The Reya Network API from Conduit — 1 operation(s) for reya network.
+- [Conduit Zircuit Mainnet API](https://apis.io/apis/conduit/conduit-zircuit-mainnet-api/) — The Zircuit Mainnet API from Conduit — 1 operation(s) for zircuit mainnet.
+- [Conduit Base Mainnet API](https://apis.io/apis/conduit/conduit-base-mainnet-api/) — The Base Mainnet API from Conduit, for base mainnet.
+- [Conduit Base Sepolia API](https://apis.io/apis/conduit/conduit-base-sepolia-api/) — The Base Sepolia API from Conduit, for base sepolia.
+- [Conduit Dia Testnet Ywxw5ybu5j API](https://apis.io/apis/conduit/conduit-dia-testnet-ywxw5ybu5j-api/) — The Dia Testnet Ywxw5ybu5j API from Conduit, for dia testnet ywxw5ybu5j.
+- [Conduit Elysium Mainnet API](https://apis.io/apis/conduit/conduit-elysium-mainnet-api/) — The Elysium Mainnet API from Conduit, for elysium mainnet.
+- [Conduit Ethereum Mainnet API](https://apis.io/apis/conduit/conduit-ethereum-mainnet-api/) — The Ethereum Mainnet API from Conduit, for ethereum mainnet.
+- [Conduit Ethereum Sepolia API](https://apis.io/apis/conduit/conduit-ethereum-sepolia-api/) — The Ethereum Sepolia API from Conduit, for ethereum sepolia.
+- [Conduit Gensyn Mainnet API](https://apis.io/apis/conduit/conduit-gensyn-mainnet-api/) — The Gensyn Mainnet API from Conduit, for gensyn mainnet.
+- [Conduit JSON RPC Reference API](https://apis.io/apis/conduit/conduit-json-rpc-reference-api/) — The JSON RPC Reference API from Conduit, for json rpc reference.
+- [Conduit Robinhood Mainnet API](https://apis.io/apis/conduit/conduit-robinhood-mainnet-api/) — The Robinhood Mainnet API from Conduit, for robinhood mainnet.
+- [Conduit Robinhood Testnet API](https://apis.io/apis/conduit/conduit-robinhood-testnet-api/) — The Robinhood Testnet API from Conduit, for robinhood testnet.
 
 ### Published properties
 
@@ -142,6 +150,12 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Conduit Agentic Access](https://apis.io/agentic-access/conduit/conduit-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Conduit Context](https://apis.io/jsonld/conduit/conduit-context/)
 
 #### Collections (52)
 
@@ -174,11 +188,42 @@ Postman and Open Collection request collections.
 - [Conduit Nodes Aevo Mainnet Prod 0 Metal L2 Testnet 3bbzi9kufn API](https://apis.io/collections/conduit/open-conduit-metal-l2-testnet-3bbzi9kufn-api/)
 - …and 27 more published on APIs.io
 
-#### Overlays (1)
+#### Overlays (51)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Conduit Nodes Overlay](https://apis.io/overlays/conduit/conduit-nodes-overlay/)
+- [Conduit Aevo Mainnet Prod 0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-aevo-mainnet-prod-0-api-phrasing-overlay/)
+- [Conduit Aevo Testnet K1Zx5A2Ajj Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-aevo-testnet-k1zx5a2ajj-api-phrasing-overlay/)
+- [Conduit Bob Mainnet 0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-bob-mainnet-0-api-phrasing-overlay/)
+- [Conduit Bob Sepolia Dm6Uw0Yhh3 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-bob-sepolia-dm6uw0yhh3-api-phrasing-overlay/)
+- [Conduit Celes 8F2Cp9Klol Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-celes-8f2cp9klol-api-phrasing-overlay/)
+- [Conduit Chainbounty Wds7P7Mqo6 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-chainbounty-wds7p7mqo6-api-phrasing-overlay/)
+- [Conduit Codex Mainnet 4S9Qf7Vr0K Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-codex-mainnet-4s9qf7vr0k-api-phrasing-overlay/)
+- [Conduit Codex Testnet Vmc5Bxalmp Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-codex-testnet-vmc5bxalmp-api-phrasing-overlay/)
+- [Conduit Conduit Demo Cdk G3 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-conduit-demo-cdk-g3-api-phrasing-overlay/)
+- [Conduit Dia Lasernet Mainnet N208Gs8Dc3 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-dia-lasernet-mainnet-n208gs8dc3-api-phrasing-overlay/)
+- [Conduit Doma Dev Ix58Nm4Rnd Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-doma-dev-ix58nm4rnd-api-phrasing-overlay/)
+- [Conduit Doma Mainnet Qvzsfv8Nv0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-doma-mainnet-qvzsfv8nv0-api-phrasing-overlay/)
+- [Conduit Dust Mainnet 0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-dust-mainnet-0-api-phrasing-overlay/)
+- [Conduit Edu Chain Mainnet Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-edu-chain-mainnet-api-phrasing-overlay/)
+- [Conduit Edu Chain Testnet Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-edu-chain-testnet-api-phrasing-overlay/)
+- [Conduit Elysium Testnet Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-elysium-testnet-api-phrasing-overlay/)
+- [Conduit Flynet Testnet 3S9G5Ptucn Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-flynet-testnet-3s9g5ptucn-api-phrasing-overlay/)
+- [Conduit Flynet U82Lq6Zgmf Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-flynet-u82lq6zgmf-api-phrasing-overlay/)
+- [Conduit Forknet Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-forknet-api-phrasing-overlay/)
+- [Conduit Gravity Mainnet 0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-gravity-mainnet-0-api-phrasing-overlay/)
+- [Conduit Hpp Mainnet Xeajiyxsci Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-hpp-mainnet-xeajiyxsci-api-phrasing-overlay/)
+- [Conduit Hpp Sepolia Turdrv0107 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-hpp-sepolia-turdrv0107-api-phrasing-overlay/)
+- [Conduit Katana Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-katana-api-phrasing-overlay/)
+- [Conduit Katana Bokuto Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-katana-bokuto-api-phrasing-overlay/)
+- [Conduit Lyra Mainnet 0 Api Phrasing Overlay](https://apis.io/overlays/conduit/conduit-lyra-mainnet-0-api-phrasing-overlay/)
+- …and 26 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Conduit API Rules](https://apis.io/rules/conduit/conduit-rules/)
 
 #### Security (4)
 
@@ -189,11 +234,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Conduit Trust Center](https://apis.io/security/conduit/conduit-trust-center/)
 - [Conduit Vulnerability Disclosure](https://apis.io/security/conduit/conduit-vulnerability-disclosure/)
 
+#### Plans and pricing (2)
+
+Published plans, tiers and prices.
+
+- [Conduit Plans Pricing](https://apis.io/plans/conduit/conduit-plans-pricing/)
+- [Conduit Price Estimates](https://apis.io/plans/conduit/conduit-price-estimates/)
+
 #### Rate limits (1)
 
 Published request limits.
 
 - [Conduit Rate Limits](https://apis.io/rate-limits/conduit/conduit-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Conduit Finops](https://apis.io/finops/conduit/conduit-finops/)
 
 ## Where to find this API
 
@@ -216,18 +274,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 53.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 64.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 33.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 76.3 |
+| Contract quality | 40.8 |
+| Contract governance | 31.8 |
+| Operational transparency | 76.2 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 47.4 |
+| Access clarity | 87.2 |
 
-**Agent readiness 32.6** — agent-ready
+**Agent readiness 31.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -252,6 +310,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
