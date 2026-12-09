@@ -72,7 +72,7 @@ Conduit is a blockchain infrastructure provider that lets teams design, deploy, 
 
 Everything profiled for Conduit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/conduit/](https://apis.io/providers/conduit/)** — or go straight to one of the APIs or properties below.
 
-### APIs (60)
+### APIs (61)
 
 - [Conduit Aevo Mainnet Prod 0 API](https://apis.io/apis/conduit/conduit-aevo-mainnet-prod-0-api/) — The Aevo Mainnet Prod 0 API from Conduit — 1 operation(s) for aevo mainnet prod 0.
 - [Conduit Aevo Testnet K1zx5a2ajj API](https://apis.io/apis/conduit/conduit-aevo-testnet-k1zx5a2ajj-api/) — The Aevo Testnet K1zx5a2ajj API from Conduit — 1 operation(s) for aevo testnet k1zx5a2ajj.
@@ -134,6 +134,7 @@ Everything profiled for Conduit is published on APIs.io rather than in this repo
 - [Conduit JSON RPC Reference API](https://apis.io/apis/conduit/conduit-json-rpc-reference-api/) — The JSON RPC Reference API from Conduit, for json rpc reference.
 - [Conduit Robinhood Mainnet API](https://apis.io/apis/conduit/conduit-robinhood-mainnet-api/) — The Robinhood Mainnet API from Conduit, for robinhood mainnet.
 - [Conduit Robinhood Testnet API](https://apis.io/apis/conduit/conduit-robinhood-testnet-api/) — The Robinhood Testnet API from Conduit, for robinhood testnet.
+- [Conduit Aevo Mainnet Prod 0 API](https://apis.io/apis/conduit/conduit-aevo-mainnet-prod-0-api/) — The Aevo Mainnet Prod 0 API from Conduit — 1 operation(s) for aevo mainnet prod 0.
 
 ### Published properties
 
@@ -150,6 +151,13 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Conduit Agentic Access](https://apis.io/agentic-access/conduit/conduit-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [alchemy_getTransactionReceipts_Param_block](https://apis.io/schemas/conduit/conduit-alchemy-get-transaction-receipts-param-block/)
+- [ReceiptInfo](https://apis.io/schemas/conduit/conduit-receipt-info/)
 
 #### JSON-LD (1)
 
